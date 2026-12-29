@@ -4,12 +4,12 @@
   /* 黃色只代表「你」，其他地方不要用 */
   --me: #ffe04f; --tank: #7db2ff; --heal: #7ad69a; --dps: #ff9a8a; --phase: #b9a7e8;
   --display: "Noto Serif TC", "Songti TC", PMingLiU, serif;
-  --cols: minmax(19.5rem, 2fr) minmax(38rem, 3fr);
+  --cols: minmax(19.5rem, 2fr) minmax(40.5rem, 3fr);
   --gutter: clamp(1.5rem, 2.4vw, 3.25rem);
   color-scheme: dark; scroll-padding-top: 1rem;
-  /* 螢幕越寬字越大，2560 寬約 18px */
-  font-size: clamp(100%, .75rem + .234vw, 120%);
 }
+/* 整頁的大小都跟著這個值。手機維持 16px，1920 寬約 15px，2560 寬約 17px */
+@media (min-width: 48em) { :root { font-size: clamp(93.75%, .675rem + .234vw, 108%); } }
 .p1 { --phase: #7fd3c0; } .p2 { --phase: #c9a2ff; } .p3 { --phase: #86b6ff; } .p4 { --phase: #ff9fbd; } .p5 { --phase: #e8a26a; }
 .tank { --c: var(--tank); } .heal { --c: var(--heal); } .dps { --c: var(--dps); }
 
