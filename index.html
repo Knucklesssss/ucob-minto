@@ -7,80 +7,99 @@
 <meta name="description" content="絕巴哈姆特（UCOB）minto 打法繁中圖解，P1 到 P5。選擇職能後，每張站位圖都會標出你的位置。">
 <meta property="og:title" content="絕巴哈姆特 minto 打法">
 <meta property="og:description" content="P1 到 P5 繁中圖解。選擇職能，每張圖都標出你的位置。">
-<meta name="theme-color" content="#231b38">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23342950'/><circle cx='16' cy='16' r='6' fill='%23ffd66b'/></svg>">
+<meta name="theme-color" content="#2b2144">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23342950'/><circle cx='16' cy='16' r='6' fill='%23ffe04f'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&text=絕巴哈姆特minto打法P12345雙塔尼亞奈爾至尊與黃金&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<svg width="0" height="0" aria-hidden="true"><defs><marker id="tip" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="4.4" markerHeight="4.4" orient="auto"><path d="M0 0L6 3L0 6Z"/></marker></defs></svg>
+<svg width="0" height="0" aria-hidden="true"><defs>
+  <marker id="tip" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="4.4" markerHeight="4.4" orient="auto"><path d="M0 0L6 3L0 6Z"/></marker>
+  <clipPath id="arena"><circle r="21"/></clipPath>
+</defs></svg>
 <a class="skip" href="#start">跳到攻略內容</a>
 
-<div class="roles" role="group" aria-label="選擇你的職能">
-  <span>我是</span>
-  <button value="MT" class="tank">MT</button><button value="ST" class="tank">ST</button>
-  <button value="H1" class="heal">H1</button><button value="H2" class="heal">H2</button><button value="H3" class="heal">H3</button>
-  <button value="D1" class="dps">D1</button><button value="D2" class="dps">D2</button><button value="D3" class="dps">D3</button>
+<div class="rail">
+  <div class="roles" role="group" aria-label="選擇你的職能">
+    <span>你的職能</span>
+    <button value="MT" class="tank">MT</button><button value="ST" class="tank">ST</button>
+    <button value="H1" class="heal">H1</button><button value="H2" class="heal">H2</button><button value="H3" class="heal">H3</button>
+    <button value="D1" class="dps">D1</button><button value="D2" class="dps">D2</button><button value="D3" class="dps">D3</button>
+  </div>
+  <nav aria-label="攻略段落"><ul>
+    <li><a href="#start">開打前</a><ul>
+      <li><a href="#quotes">奈爾台詞</a></li></ul></li>
+    <li class="p1"><a href="#p1"><b>P1</b> <span>雙塔尼亞</span></a><ul>
+      <li><a href="#p1-1">開場</a></li><li><a href="#p1-2">74%</a></li><li><a href="#p1-3">44%</a></li></ul></li>
+    <li class="p2"><a href="#p2"><b>P2</b> <span>奈爾</span></a><ul>
+      <li><a href="#p2-1">天崩地裂</a></li><li><a href="#p2-2">冰火雷規則</a></li><li><a href="#p2-3">第一輪</a></li><li><a href="#p2-4">第二、三輪</a></li><li><a href="#p2-5">第四輪</a></li><li><a href="#p2-6">小龍俯衝</a></li></ul></li>
+    <li class="p3"><a href="#p3"><b>P3</b> <span>至尊巴哈</span></a><ul>
+      <li><a href="#p3-1">進軍</a></li><li><a href="#p3-2">黑炎</a></li><li><a href="#p3-3">災厄</a></li><li><a href="#p3-4">天地</a></li><li><a href="#p3-5">連擊</a></li><li><a href="#p3-6">群龍</a></li></ul></li>
+    <li class="p4"><a href="#p4"><b>P4</b> <span>雙王</span></a><ul>
+      <li><a href="#p4-1">開場到撞球</a></li><li><a href="#p4-2">奈爾台詞</a></li><li><a href="#p4-3">第二輪</a></li></ul></li>
+    <li class="p5"><a href="#p5"><b>P5</b> <span>金巴哈</span></a><ul>
+      <li><a href="#p5-1">分攤與死刑</a></li><li><a href="#p5-2">地火</a></li></ul></li>
+    <li><a href="#source">來源</a></li>
+  </ul></nav>
 </div>
 
-<nav aria-label="攻略段落">
-  <a href="#start" class="phase">開打前</a>
-  <a href="#p1" class="phase">P1 雙塔尼亞</a>
-  <a href="#p1-1">開場</a><a href="#p1-2">74% 之後</a><a href="#p1-3">44% 之後</a>
-  <a href="#p2" class="phase">P2 奈爾</a>
-  <a href="#p2-1">天崩地裂</a><a href="#p2-2">冰火雷規則</a><a href="#p2-3">第一輪</a><a href="#p2-4">第二、三輪</a><a href="#p2-5">第四輪</a><a href="#p2-6">小龍俯衝</a>
-  <a href="#p3" class="phase">P3 至尊巴哈</a>
-  <a href="#p3-1">進軍</a><a href="#p3-2">黑炎</a><a href="#p3-3">災厄</a><a href="#p3-4">天地</a><a href="#p3-5">連擊</a><a href="#p3-6">群龍</a>
-  <a href="#p4" class="phase">P4 雙王</a>
-  <a href="#p4-1">開場到撞球</a><a href="#p4-2">奈爾台詞</a><a href="#p4-3">第二輪</a>
-  <a href="#p5" class="phase">P5 金巴哈</a>
-  <a href="#p5-1">分攤與死刑</a><a href="#p5-2">地火</a>
-  <a href="#source" class="phase">來源</a>
-</nav>
-
 <main>
-<header class="hero" id="start">
-  <h1>絕巴哈姆特<br>minto 打法</h1>
-  <p>2 坦 3 補 3 DPS 的 P1 到 P5 走位。先在上方選你的職能，每張圖和每段分工都會標出你。</p>
+<header class="mech hero" id="start">
+  <div class="say">
+    <h1>絕巴哈姆特<br> minto 打法</h1>
+    <p class="lead">2 坦 3 補 3 DPS 的 P1 到 P5 走位。選好你的職能，每張圖和每段分工都會標出你。</p>
+    <noscript><p class="tip">站位圖要開啟 JavaScript 才會顯示。</p></noscript>
+  </div>
+  <div class="show">
+    <figure data-map="marks"><figcaption>場地標記</figcaption></figure>
+    <div>
+      <dl class="terms">
+        <dt>1、2、3</dt><dd>P1 依序放拘束器的位置。P3、P4 還會用到，要放準。</dd>
+        <dt>4</dt><dd>場中，多數集合與分攤的地點。</dd>
+        <dt>A</dt><dd>北側。P2 處理火球與白圈。</dd>
+        <dt>B、C</dt><dd>P2 兩位小龍俯衝引導者的定點。</dd>
+      </dl>
+      <h2 class="label" id="legend">圖例</h2>
+      <ul class="legend" aria-labelledby="legend">
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><g class="who mine"><rect x="-2" y="-1.5" width="4" height="3" rx="1.5"/><text>你</text></g></svg>你的位置</li>
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><g class="boss"><rect x="-2" y="-1.5" width="4" height="3" rx="1.5"/><text>王</text></g></svg>王的位置</li>
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><circle class="bad" r="1.8"/></svg>危險範圍</li>
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><circle class="good" r="1.8"/></svg>要站進去</li>
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><circle class="link" r="1.6"/></svg>拘束器</li>
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><circle class="tower" r="1.7"/></svg>塔</li>
+        <li><svg viewBox="-3 -2 6 4" aria-hidden="true"><path class="go" marker-end="url(#tip)" d="M-2.4 0H1.8"/></svg>移動方向</li>
+      </ul>
+    </div>
+  </div>
 </header>
 
-<section class="mech">
-  <h3>場地標記</h3>
-  <div class="maps one">
-    <figure data-map="marks"><figcaption>1、2、3 是 P1 放拘束器的順序，4 是場中</figcaption></figure>
+<section class="mech" id="quotes">
+  <div class="say">
+    <h2>奈爾台詞怎麼聽</h2>
+    <p>只聽關鍵字，先出現的先處理。P2、P3 災厄和 P4 都用同一套。例如：</p>
+    <p class="quote">「我自<em>月</em>而來攜<em>鋼鐵</em><em>降臨</em>於此！」</p>
+    <p>依序是月環、鋼鐵、散開。</p>
   </div>
-  <dl class="terms">
-    <dt>1、2、3</dt><dd>P1 依序把拘束器放在這裡。P3、P4 還會用到，位置要準。</dd>
-    <dt>4</dt><dd>場中，多數集合與分攤的地點。</dd>
-    <dt>A</dt><dd>北側。P2 處理火球與白圈。</dd>
-    <dt>B、C</dt><dd>P2 兩位小龍俯衝引導者的定點。</dd>
-  </dl>
-</section>
-
-<section class="mech">
-  <h3>奈爾台詞怎麼聽</h3>
-  <p>只聽關鍵字，照出現順序處理。P2、P3 災厄和 P4 都用同一套。</p>
-  <table>
-    <thead><tr><th scope="col">關鍵字</th><th scope="col">招式</th><th scope="col">做什麼</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">月</th><td>月流電圈（月環）</td><td>靠近奈爾</td></tr>
-      <tr><th scope="row">鋼鐵、鐵血</th><td>鋼鐵戰車</td><td>遠離奈爾</td></tr>
-      <tr><th scope="row">熾熱、燃燒</th><td>熱離子光束</td><td>集合分攤</td></tr>
-      <tr><th scope="row">降臨</th><td>凶鳥衝</td><td>散開</td></tr>
-      <tr><th scope="row">星降</th><td>隕石流</td><td>散開</td></tr>
-      <tr><th scope="row">紅月</th><td>月華衝</td><td>離開坦克</td></tr>
-    </tbody>
-  </table>
-  <details>
-    <summary>招式名稱和常用說法對照</summary>
-    <p>本站使用繁中版遊戲內的名稱。</p>
+  <div class="show">
     <table>
+      <caption>關鍵字對應的招式</caption>
+      <thead><tr><th scope="col">關鍵字</th><th scope="col">招式</th><th scope="col">做什麼</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">月</th><td>月流電圈（月環）</td><td>靠近奈爾</td></tr>
+        <tr><th scope="row">鋼鐵、鐵血</th><td>鋼鐵戰車</td><td>遠離奈爾</td></tr>
+        <tr><th scope="row">熾熱、燃燒</th><td>熱離子光束</td><td>集合分攤</td></tr>
+        <tr><th scope="row">降臨</th><td>凶鳥衝</td><td>散開</td></tr>
+        <tr><th scope="row">星降</th><td>隕石流</td><td>散開</td></tr>
+        <tr><th scope="row">紅月</th><td>月華衝</td><td>離開坦克</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <caption>本站用遊戲內的名稱</caption>
       <thead><tr><th scope="col">遊戲內名稱</th><th scope="col">隊伍常說</th></tr></thead>
       <tbody>
-        <tr><th scope="row">百萬火光</th><td>百萬核爆</td></tr>
-        <tr><th scope="row">十億火光</th><td>十億核爆</td></tr>
+        <tr><th scope="row">百萬火光、十億火光</th><td>百萬核爆、十億核爆</td></tr>
         <tr><th scope="row">百京火光</th><td>地火、百京核爆</td></tr>
         <tr><th scope="row">火光吐息</th><td>核爆吐息</td></tr>
         <tr><th scope="row">夷為平地</th><td>平擊</td></tr>
@@ -90,7 +109,7 @@
         <tr><th scope="row">雷光鏈</th><td>雷翼、雷點名</td></tr>
       </tbody>
     </table>
-  </details>
+  </div>
 </section>
 
 <section class="phase-head p1" id="p1">
@@ -99,74 +118,80 @@
 </section>
 
 <section class="mech p1" id="p1-1">
-  <h3>開場到 74%</h3>
-  <ol class="steps">
-    <li>MT 把王拉到 1 號標，面向場外。</li>
-    <li><b>垂直下落</b>：正面扇形順劈，只有坦克在前面。</li>
-    <li><b>旋風</b>：全員照圖散開，詠唱結束就離開腳下。</li>
-    <li><b>火球</b>：五人到王背後分攤，坦克和 H2 不吃。H2 被點名時，改由 D3 不吃。</li>
-    <li><b>死刑</b>：打完換坦。</li>
-    <li>再一次垂直下落與火球。重複到 74%，拘束器掉在 1 號標後，ST 把王拉去 2 號標。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p1-spread"><figcaption>旋風散開</figcaption></figure>
-    <figure data-map="p1-fire"><figcaption>火球分攤</figcaption></figure>
+  <div class="say">
+    <h3>開場到 74%</h3>
+    <ol class="steps">
+      <li>MT 把王拉到 1 號標，面向場外。</li>
+      <li><b>垂直下落</b>：正面扇形順劈，只有坦克在前面。</li>
+      <li><b>旋風</b>：全員照圖散開，詠唱結束就離開腳下。</li>
+      <li><b>火球</b>：五人到王背後分攤，坦克和 H2 不吃。H2 被點名時，改由 D3 不吃。</li>
+      <li><b>死刑</b>：打完換坦。</li>
+      <li>再一次垂直下落與火球。重複到 74%，拘束器掉在 1 號標後，ST 把王拉去 2 號標。</li>
+    </ol>
+    <p class="tip">這段減傷不要開太多，留傷害累積極限技量表，P2 要用坦克極限技。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>開場拉 1 號標；死刑後換坦。</li>
+      <li data-r="ST"><b>ST</b>死刑後接王；第一個拘束器掉落後拉去 2 號標。</li>
+      <li data-r="H2"><b>H2</b>站遠，不吃火球。自己被點名就進去分攤。</li>
+      <li data-r="D3"><b>D3</b>平常分攤；H2 被點名時出來。</li>
+      <li data-r="H1 H3 D1 D2"><b>H1 H3 D1 D2</b>兩次火球都分攤。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>開場拉 1 號標；死刑後換坦。</li>
-    <li data-r="ST"><b>ST</b>死刑後接王；第一個拘束器掉落後拉去 2 號標。</li>
-    <li data-r="H2"><b>H2</b>站遠，不吃火球。自己被點名就進去分攤。</li>
-    <li data-r="D3"><b>D3</b>平常分攤；H2 被點名時出來。</li>
-    <li data-r="H1 H3 D1 D2"><b>H1 H3 D1 D2</b>兩次火球都分攤。</li>
-  </ul>
-  <p class="tip">這段減傷不要開太多，留傷害累積極限技量表，P2 要用坦克極限技。</p>
+  <div class="show">
+    <figure data-map="p1-spread"><figcaption><b>步驟 3</b>旋風散開</figcaption></figure>
+    <figure data-map="p1-fire"><figcaption><b>步驟 4</b>火球分攤</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p1" id="p1-2">
-  <h3>74% 到 44%</h3>
-  <ol class="steps">
-    <li><b>液體地獄</b>：H2 站最遠引導，從 C 標附近沿場邊往西跑。連續五發，其他人不要離王太遠。</li>
-    <li><b>魔力煉成</b>：點 1 名 DPS。被點的人進 1 號標拘束器引爆黑球，其他人離開爆炸範圍。</li>
-    <li><b>液體地獄</b>：H2 接著上次的位置往西北引導。</li>
-    <li><b>死刑</b>：換坦。</li>
-    <li><b>魔力煉成＋旋風</b>：先在拘束器外讓旋風落下，再進去引爆黑球。傷害夠高會跳過這次。</li>
-    <li>垂直下落。44% 掉第二個拘束器後，MT 立刻把王拉到 3 號標。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p1-second"><figcaption>站位與第一次液體地獄路線</figcaption></figure>
-    <figure data-map="p1-orb"><figcaption>旋風先落在外面，再進拘束器</figcaption></figure>
+  <div class="say">
+    <h3>74% 到 44%</h3>
+    <ol class="steps">
+      <li><b>液體地獄</b>：H2 站最遠引導，從 C 標附近沿場邊往西跑。連續五發，其他人不要離王太遠。</li>
+      <li><b>魔力煉成</b>：點 1 名 DPS。被點的人進 1 號標拘束器引爆黑球，其他人離開爆炸範圍。</li>
+      <li><b>液體地獄</b>：H2 接著上次的位置往西北引導。</li>
+      <li><b>死刑</b>：換坦。</li>
+      <li><b>魔力煉成＋旋風</b>：先在拘束器外讓旋風落下，再進去引爆黑球。傷害夠高會跳過這次。</li>
+      <li>垂直下落。44% 掉第二個拘束器後，MT 立刻把王拉到 3 號標。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>死刑時換坦；第二個拘束器掉落後把王拉去 3 號標。</li>
+      <li data-r="ST"><b>ST</b>把王停在 2 號標，死刑時換坦。</li>
+      <li data-r="H2"><b>H2</b>引導兩次液體地獄，全程保持最遠。</li>
+      <li data-r="H1 H3"><b>H1 H3</b>待在中距離，不要比 H2 遠。</li>
+      <li data-r="D1 D2 D3"><b>D1 D2 D3</b>被點黑球就去 1 號標。引爆後 16 秒內再碰黑球會死。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="H2"><b>H2</b>引導兩次液體地獄，全程保持最遠。</li>
-    <li data-r="D1 D2 D3"><b>D1 D2 D3</b>被點黑球就去 1 號標。引爆後 16 秒內再碰黑球會死。</li>
-    <li data-r="MT"><b>MT</b>死刑時換坦；第二個拘束器掉落後把王拉去 3 號標。</li>
-    <li data-r="ST"><b>ST</b>把王停在 2 號標，死刑時換坦。</li>
-    <li data-r="H1 H3"><b>H1 H3</b>待在中距離，不要比 H2 遠。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p1-second"><figcaption><b>步驟 1</b>站位與液體地獄路線</figcaption></figure>
+    <figure data-map="p1-orb"><figcaption><b>步驟 5</b>先等旋風，再進拘束器</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p1" id="p1-3">
-  <h3>44% 到 0%</h3>
-  <p>以下順序會一直重複到王倒下。</p>
-  <ol class="steps">
-    <li><b>液體地獄（引導）＋黑球兩顆</b>：H2 在北側引導。兩名被點的 DPS，靠西的去 1 號標，靠東的去 2 號標。</li>
-    <li><b>火球點名＋液體地獄（隨機）</b>：這次點誰都有可能，和距離無關。被追的人邊跑邊往集合點靠近。</li>
-    <li><b>火球分攤</b>：第五發液體地獄落下後馬上判定，全員在王北側集合，H2 留在遠處不吃。</li>
-    <li><b>死刑＋垂直下落</b>：換坦。</li>
-    <li><b>黑球兩顆＋旋風</b>：先在拘束器外側等旋風，再進去引爆。</li>
-    <li>死刑＋垂直下落，回到第 1 步。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p1-third"><figcaption>站位與北側液體地獄路線</figcaption></figure>
-    <figure data-map="p1-orbs"><figcaption>兩顆黑球，先在外側等旋風</figcaption></figure>
+  <div class="say">
+    <h3>44% 到 0%</h3>
+    <p>以下順序會一直重複到王倒下。</p>
+    <ol class="steps">
+      <li><b>液體地獄（引導）＋黑球兩顆</b>：H2 在北側引導。兩名被點的 DPS，靠西的去 1 號標，靠東的去 2 號標。</li>
+      <li><b>火球點名＋液體地獄（隨機）</b>：這次點誰都有可能，和距離無關。被追的人邊跑邊往集合點靠近。</li>
+      <li><b>火球分攤</b>：第五發液體地獄落下後馬上判定，全員在王北側集合，H2 留在遠處不吃。</li>
+      <li><b>死刑＋垂直下落</b>：換坦。</li>
+      <li><b>黑球兩顆＋旋風</b>：先在拘束器外側等旋風，再進去引爆。</li>
+      <li>死刑＋垂直下落，回到第 1 步。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>每次死刑都換坦，順劈朝場外。</li>
+      <li data-r="H2"><b>H2</b>引導第一次液體地獄，由西北往北跑，之後留在東北。被點火球時才進去分攤。</li>
+      <li data-r="H1 H3"><b>H1 H3</b>黑球時離開 1、2 號標，火球時回王北側。</li>
+      <li data-r="D1"><b>D1</b>站東側，被點黑球去 2 號標。</li>
+      <li data-r="D2 D3"><b>D2 D3</b>站西側。和 D1 一起被點就去 1 號標；兩人同時被點時 D3 去 1、D2 去 2。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="H2"><b>H2</b>引導第一次液體地獄，由西北往北跑，之後留在東北。被點火球時才進去分攤。</li>
-    <li data-r="D1"><b>D1</b>站東側，被點黑球去 2 號標。</li>
-    <li data-r="D2 D3"><b>D2 D3</b>站西側。和 D1 一起被點就去 1 號標；兩人同時被點時 D3 去 1、D2 去 2。</li>
-    <li data-r="MT ST"><b>MT ST</b>每次死刑都換坦，順劈朝場外。</li>
-    <li data-r="H1 H3"><b>H1 H3</b>黑球時離開 1、2 號標，火球時回王北側。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p1-third"><figcaption><b>步驟 1</b>站位與液體地獄路線</figcaption></figure>
+    <figure data-map="p1-orbs"><figcaption><b>步驟 5</b>兩顆黑球，先在外側等</figcaption></figure>
+  </div>
 </section>
 
 <section class="phase-head p2" id="p2">
@@ -175,117 +200,148 @@
 </section>
 
 <section class="mech p2" id="p2-1">
-  <h3>天崩地裂到月華衝</h3>
-  <ol class="steps">
-    <li>全員在 3 號標承受<b>天崩地裂</b>，往南擊退到場邊。</li>
-    <li>站進中央柱子放出的扇形之間，照圖散開，吃第一波隕石流（四人）。</li>
-    <li>全員<b>逆時針</b>移一格，躲第二次扇形，吃第二波隕石流（另外四人）。</li>
-    <li><b>月華衝</b>由 MT 開無敵處理。這招有範圍，先不要急著集合。</li>
-    <li>馬上接<b>巴哈姆特之爪</b>：對仇恨第一連打五下，沒有詠唱。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p2-knock"><figcaption>3 號標往南擊退</figcaption></figure>
-    <figure data-map="p2-cones"><figcaption>扇形之間散開，之後逆時針一格</figcaption></figure>
+  <div class="say">
+    <h3>天崩地裂到月華衝</h3>
+    <ol class="steps">
+      <li>全員在 3 號標承受<b>天崩地裂</b>，往南擊退到場邊。</li>
+      <li>站進中央柱子放出的扇形之間，照圖散開，吃第一波隕石流（四人）。</li>
+      <li>全員<b>逆時針</b>移一格，躲第二次扇形，吃第二波隕石流（另外四人）。</li>
+      <li><b>月華衝</b>由 MT 開無敵處理。這招有範圍，先不要急著集合。</li>
+      <li>馬上接<b>巴哈姆特之爪</b>：對仇恨第一連打五下，沒有詠唱。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>站內圈。開無敵接月華衝，再把奈爾拉到 4 號標與 A 標之間。</li>
+      <li data-r="ST D1 D2"><b>ST D1 D2</b>站內圈。</li>
+      <li data-r="H1 H2 H3 D3"><b>H1 H2 H3 D3</b>站外圈，不要和內圈的人重疊。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>開無敵接月華衝，再把奈爾拉到 4 號標與 A 標之間。</li>
-    <li data-r="ST D1 D2"><b>ST D1 D2</b>站內圈。</li>
-    <li data-r="H1 H2 H3 D3"><b>H1 H2 H3 D3</b>站外圈，內外不要重疊。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p2-knock"><figcaption><b>步驟 1</b>3 號標往南擊退</figcaption></figure>
+    <figure data-map="p2-cones"><figcaption><b>步驟 2、3</b>散開，再逆時針一格</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p2" id="p2-2">
-  <h3>冰火雷規則</h3>
-  <p>奈爾停在 4 號標與 A 標之間，五條小龍從場邊放招。沒事的人都回 4 號標。</p>
-  <div class="maps one">
-    <figure data-map="p2-base"><figcaption>基本站位</figcaption></figure>
+  <div class="say">
+    <h3>冰火雷規則</h3>
+    <p>奈爾停在 4 號標與 A 標之間，五條小龍從場邊放招。沒事的人都回 4 號標。</p>
+    <p class="tip">雷光鏈左右優先順序：MT＜ST＜H1＜H2＜H3＜D1＜D2＜D3。兩人中排前面的去左，另一人去右。</p>
+    <ul class="you" aria-label="各職能的雷光鏈方向">
+      <li data-r="MT"><b>MT</b>被點雷永遠去左。</li>
+      <li data-r="ST"><b>ST</b>被點雷去左；和 MT 一起時去右。</li>
+      <li data-r="H1"><b>H1</b>被點雷去左；和坦克一起時去右。</li>
+      <li data-r="H2"><b>H2</b>被點雷去左；和坦克或 H1 一起時去右。</li>
+      <li data-r="H3"><b>H3</b>被點雷去右；和 DPS 一起時去左。</li>
+      <li data-r="D1"><b>D1</b>被點雷去右；和 D2 或 D3 一起時去左。</li>
+      <li data-r="D2"><b>D2</b>被點雷去右；和 D3 一起時去左。</li>
+      <li data-r="D3"><b>D3</b>被點雷永遠去右。</li>
+    </ul>
   </div>
-  <dl class="terms">
-    <dt>火球</dt><dd>帶著火減益再吃一次火會死，中間要靠冰球抵銷。四次依序由<b>全員</b>、<b>只有連線者</b>、<b>第二次連線者以外</b>、<b>全員</b>承受。</dd>
-    <dt>寒冰球</dt><dd>輪流點名。有人倒下時會落到別人身上，連吃兩次會死。</dd>
-    <dt>雷光鏈</dt><dd>點兩人，5 秒後爆炸，要離開人群。八人各中一次，坦克也會中。</dd>
-    <dt>死亡風暴</dt><dd>死宣。第一次點 2 人（6、10 秒），第二、三次點 3 人（6、10、16 秒）。八人各中一次。</dd>
-    <dt>救世之翼</dt><dd>腳下出現白圈，炸開後踩上去解死宣。秒數短的人先踩。</dd>
-  </dl>
-  <p class="tip">雷光鏈左右優先順序：MT＜ST＜H1＜H2＜H3＜D1＜D2＜D3。兩人中排前面的去左，另一人去右。</p>
+  <div class="show">
+    <figure data-map="p2-base"><figcaption>基本站位</figcaption></figure>
+    <dl class="terms">
+      <dt>火球</dt><dd>帶著火減益再吃一次火會死，中間要靠冰球抵銷。四次依序由<b>全員</b>、<b>只有連線者</b>、<b>第二次連線者以外</b>、<b>全員</b>承受。</dd>
+      <dt>寒冰球</dt><dd>輪流點名。有人倒下時會落到別人身上，連吃兩次會死。</dd>
+      <dt>雷光鏈</dt><dd>點兩人，5 秒後爆炸，要離開人群。八人各中一次，坦克也會中。</dd>
+      <dt>死亡風暴</dt><dd>死宣。第一次點 2 人（6、10 秒），第二、三次點 3 人（6、10、16 秒）。八人各中一次。</dd>
+      <dt>救世之翼</dt><dd>腳下出現白圈，炸開後踩上去解死宣。秒數短的人先踩。</dd>
+    </dl>
+  </div>
 </section>
 
 <section class="mech p2" id="p2-3">
-  <h3>第一輪冰火雷</h3>
-  <p>台詞一定是「月環」開頭，接鋼鐵或分攤。</p>
-  <ol class="steps">
-    <li>雷光鏈的兩人往左右出去，其他人留在 4 號標等月環。</li>
-    <li>月環後全員到 3 號標集合，處理鋼鐵或分攤，再一起吃第一次火球。</li>
-    <li>第一個白圈放在 3 號標，死宣 6 秒的人留下來踩。</li>
-    <li>其他人走到 4 號標放第二個白圈，死宣 10 秒的人踩。</li>
-    <li>白圈都解完再回 4 號標，沒有死宣的人不要踩。接巴哈姆特之爪。</li>
-  </ol>
-  <div class="maps one">
-    <figure data-map="p2-white1"><figcaption>白圈順序：3 號標，再到 4 號標</figcaption></figure>
+  <div class="say">
+    <h3>第一輪冰火雷</h3>
+    <p>台詞一定是「月環」開頭，接鋼鐵或分攤。</p>
+    <ol class="steps">
+      <li>雷光鏈的兩人往左右出去，其他人留在 4 號標等月環。</li>
+      <li>月環後全員到 3 號標集合，處理鋼鐵或分攤，再一起吃第一次火球。</li>
+      <li>第一個白圈放在 3 號標，死宣 6 秒的人留下來踩。</li>
+      <li>其他人走到 4 號標放第二個白圈，死宣 10 秒的人踩。</li>
+      <li>白圈都解完再回 4 號標，沒有死宣的人不要踩。接巴哈姆特之爪。</li>
+    </ol>
+    <p class="tip">影片原版會看台詞調整：鋼鐵時白圈走 3→4→A，其他時候走 4→A→2 旁。本站照文字版固定走 3→4。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>把奈爾固定在 4 號標與 A 標之間，準備五連擊減傷。</li>
+      <li data-r="ST H1 H2 H3 D1 D2 D3"><b>MT 以外</b>跟人群走 4→3→4。被點雷就往左右出去，有死宣才踩白圈。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>把奈爾固定住，準備五連擊減傷。</li>
-  </ul>
-  <p class="tip">影片原版會看台詞調整：鋼鐵時白圈走 3→4→A，其他時候走 4→A→2 旁。本站照文字版固定走 3→4。</p>
+  <div class="show">
+    <figure data-map="p2-bolt"><figcaption><b>步驟 1</b>等月環時放雷</figcaption></figure>
+    <figure data-map="p2-white1"><figcaption><b>步驟 3、4</b>白圈 3 → 4</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p2" id="p2-4">
-  <h3>第二、三輪冰火雷</h3>
-  <ol class="steps">
-    <li><b>第二次火球</b>：連線者獨自到 A 標承受。身上有冰減益的人可以一起吃來解除。雷光鏈的兩人往左右出去，放完立刻回來。</li>
-    <li><b>第二次台詞</b>：先在 4 號標分攤，再處理月環或鋼鐵。</li>
-    <li>三個白圈依序放在 <b>4 號標、A 標、2 號標旁</b>，全員一起走。</li>
-    <li>第二個白圈出現時會點雷光鏈，照死宣秒數決定先後：
-      <ul>
-        <li>死宣 6 秒：踩 4 號標的白圈。</li>
-        <li>死宣 10 秒：踩 A 標的白圈，有雷也先踩再出去放。</li>
-        <li>死宣 16 秒：有雷就先放雷，再踩 2 號標旁的白圈。</li>
-      </ul>
-    </li>
-    <li><b>第三次火球</b>：第二次吃過火的人離開，其他人集合分攤。接巴哈姆特之爪。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p2-round2"><figcaption>第二次火球與雷光鏈</figcaption></figure>
-    <figure data-map="p2-white2"><figcaption>白圈順序：4、A、2 旁</figcaption></figure>
+  <div class="say">
+    <h3>第二、三輪冰火雷</h3>
+    <ol class="steps">
+      <li><b>第二次火球</b>：連線者獨自到 A 標承受。身上有冰減益的人可以一起吃來解除。雷光鏈的兩人往左右出去，放完立刻回來。</li>
+      <li><b>第二次台詞</b>：先在 4 號標分攤，再處理月環或鋼鐵。</li>
+      <li>三個白圈依序放在 <b>4 號標、A 標、2 號標旁</b>，全員一起走。</li>
+      <li>第二個白圈出現時會點雷光鏈，照死宣秒數決定先後：
+        <ul>
+          <li>死宣 6 秒：踩 4 號標的白圈。</li>
+          <li>死宣 10 秒：踩 A 標的白圈，有雷也先踩再出去放。</li>
+          <li>死宣 16 秒：有雷就先放雷，再踩 2 號標旁的白圈。</li>
+        </ul>
+      </li>
+      <li><b>第三次火球</b>：第二次吃過火的人離開，其他人集合分攤。接巴哈姆特之爪。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>讓奈爾停在原位，第三次火球後準備五連擊減傷。</li>
+      <li data-r="ST H1 H2 H3 D1 D2 D3"><b>MT 以外</b>跟人群走 4→A→2 旁。被點火、點雷或死宣時，照步驟離開或踩圈。</li>
+    </ul>
+  </div>
+  <div class="show">
+    <figure data-map="p2-round2"><figcaption><b>步驟 1</b>第二次火球與雷光鏈</figcaption></figure>
+    <figure data-map="p2-white2"><figcaption><b>步驟 3</b>白圈 4 → A → 2 旁</figcaption></figure>
   </div>
 </section>
 
 <section class="mech p2" id="p2-5">
-  <h3>第四輪冰火雷</h3>
-  <ol class="steps">
-    <li><b>第三次台詞</b>一定是凶鳥衝開頭，照圖圍著奈爾散開。</li>
-    <li>接著處理月環或鋼鐵。</li>
-    <li>全員回 4 號標吃<b>第四次火球</b>，雷光鏈的人吃完火再出去放。</li>
-    <li>三個白圈照樣放在 4 號標、A 標、2 號標旁，依死宣秒數踩。</li>
-    <li>全部解完回 4 號標。<b>凶鳥尖喙</b>詠唱時換坦。</li>
-  </ol>
-  <div class="maps one">
-    <figure data-map="p2-raven"><figcaption>凶鳥衝散開</figcaption></figure>
+  <div class="say">
+    <h3>第四輪冰火雷</h3>
+    <ol class="steps">
+      <li><b>第三次台詞</b>一定是凶鳥衝開頭，照圖圍著奈爾散開。</li>
+      <li>接著處理月環或鋼鐵。</li>
+      <li>全員回 4 號標吃<b>第四次火球</b>，雷光鏈的人吃完火再出去放。</li>
+      <li>三個白圈照樣放在 4 號標、A 標、2 號標旁，依死宣秒數踩。</li>
+      <li>全部解完回 4 號標。<b>凶鳥尖喙</b>詠唱時換坦。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>凶鳥衝站奈爾南側。凶鳥尖喙詠唱時讓出仇恨。</li>
+      <li data-r="ST"><b>ST</b>凶鳥衝站奈爾北側。凶鳥尖喙詠唱時挑釁接王。</li>
+      <li data-r="H1 H2 H3 D1 D2 D3"><b>補師與 DPS</b>凶鳥衝照圖站位，先吃火再放雷，之後跟人群走 4→A→2 旁。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>凶鳥尖喙詠唱時讓出仇恨。</li>
-    <li data-r="ST"><b>ST</b>凶鳥尖喙詠唱時挑釁接王。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p2-raven"><figcaption><b>步驟 1</b>凶鳥衝散開</figcaption></figure>
+    <figure data-map="p2-last"><figcaption><b>步驟 3、4</b>放雷位置與白圈順序</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p2" id="p2-6">
-  <h3>小龍俯衝與第七靈災</h3>
-  <p>五條小龍從 12 點鐘起順時針，分 2 條、1 條、2 條俯衝。前兩次引導，第三次全員用極限技硬扛。</p>
-  <ol class="steps">
-    <li><b>第一位</b>被標記的人往東出去，邊走邊放完超新星，再到 B 標。標記消失後回場中。</li>
-    <li><b>第二位</b>先到 6 點鐘方向放超新星，再到 C 標。標記消失後回場中。</li>
-    <li><b>第三次</b>不管標記和台詞，全員站場中，坦克開極限技，全員開防擊退。</li>
-    <li>巴哈姆特之爪後還有兩次台詞，照關鍵字處理，再接凶鳥尖喙換坦。</li>
-    <li>奈爾剩 0.1% 時全員到 3 號標集合，準備<b>第七靈災</b>。</li>
-  </ol>
-  <div class="maps one">
-    <figure data-map="p2-dives"><figcaption>兩位引導者的路線，紅圈是留下的超新星</figcaption></figure>
+  <div class="say">
+    <h3>小龍俯衝與第七靈災</h3>
+    <p>五條小龍從 12 點鐘起順時針，分 2 條、1 條、2 條俯衝。前兩次引導，第三次全員用極限技硬扛。</p>
+    <ol class="steps">
+      <li><b>第一位</b>被標記的人往東出去，邊走邊放完超新星，再到 B 標。標記消失後回場中。</li>
+      <li><b>第二位</b>先到 6 點鐘方向放超新星，再到 C 標。標記消失後回場中。</li>
+      <li><b>第三次</b>不管標記和台詞，全員站場中，坦克開極限技，全員開防擊退。</li>
+      <li>巴哈姆特之爪後還有兩次台詞，照關鍵字處理，再接凶鳥尖喙換坦。</li>
+      <li>奈爾剩 0.1% 時全員到 3 號標集合，準備<b>第七靈災</b>。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>一人在第一次俯衝打到前開極限技，被標記去引導的人不開。第七靈災再開一次：LB2 在擊退前開，LB3 在擊退後立刻開。</li>
+      <li data-r="H1 H2 H3"><b>H1 H2 H3</b>第三次俯衝開防擊退；第七靈災前上護盾與減傷。</li>
+      <li data-r="D1 D2 D3"><b>D1 D2 D3</b>第三次俯衝開防擊退。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT ST"><b>MT ST</b>一人在第一次俯衝打到前開極限技，被標記去引導的人不開。第七靈災再開一次：LB2 在擊退前開，LB3 在擊退後立刻開。</li>
-    <li data-r="H1 H2 H3"><b>H1 H2 H3</b>第三次俯衝開防擊退；第七靈災前上護盾與減傷。</li>
-    <li data-r="D1 D2 D3"><b>D1 D2 D3</b>第三次俯衝開防擊退。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p2-order"><figcaption>俯衝順序（小龍位置每次不同）</figcaption></figure>
+    <figure data-map="p2-dives"><figcaption><b>步驟 1、2</b>引導路線，紅圈是超新星</figcaption></figure>
+  </div>
 </section>
 
 <section class="phase-head p3" id="p3">
@@ -294,167 +350,177 @@
 </section>
 
 <section class="mech p3" id="p3-1">
-  <h3>進軍的三重奏</h3>
-  <p class="rule">以巴哈姆特出現的方向為北</p>
-  <ol class="steps">
-    <li>場中集合，看到巴哈姆特後左右散開。</li>
-    <li>三王一起俯衝。看到王抬起翅膀或詠唱條快結束時，用ㄑ字或 U 字往場中移動，躲旋風。</li>
-    <li>四人腳下出現<b>百萬火光</b>大圈，躲開後補師先靠近場中補血。</li>
-    <li>三招由固定的人處理：DPS 到東側分攤，補師往北、西、南放大地搖動，雙坦截走風暴之翼的線。</li>
-    <li>立刻接火光吐息，所有人離開 MT 前方。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p3-march"><figcaption>俯衝前左右散開</figcaption></figure>
-    <figure data-map="p3-shaker"><figcaption>最終站位，箭頭是 H2 之後的路線</figcaption></figure>
+  <div class="say">
+    <h3>進軍的三重奏</h3>
+    <p class="rule">以巴哈姆特出現的方向為北</p>
+    <ol class="steps">
+      <li>場中集合，看到巴哈姆特後左右散開。</li>
+      <li>三王一起俯衝。看到王抬起翅膀或詠唱條快結束時，用ㄑ字或 U 字往場中移動，躲旋風。</li>
+      <li>四人腳下出現<b>百萬火光</b>大圈，躲開後補師先靠近場中補血。</li>
+      <li>三招由固定的人處理：DPS 到東側分攤，補師往北、西、南放大地搖動，雙坦截走風暴之翼的線。</li>
+      <li>立刻接火光吐息，所有人離開 MT 前方。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>從北側截線，帶到西側。</li>
+      <li data-r="ST"><b>ST</b>從南側截線，帶到南側。兩坦的位置不能重疊，接不到線就跳一下。</li>
+      <li data-r="H1 H3"><b>H1 H3</b>H1 去北、H3 去南，都稍微偏東，不要和 H2 的扇形重疊。</li>
+      <li data-r="H2"><b>H2</b>去西側。大地搖動一判定，立刻跑到 DPS 那邊，不然會吃到火光吐息。</li>
+      <li data-r="D1 D2 D3"><b>D1 D2 D3</b>躲完大圈到東側集合分攤。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>從北側截線，帶到西側。</li>
-    <li data-r="ST"><b>ST</b>從南側截線，帶到南側。兩坦的位置不能重疊，接不到線就跳一下。</li>
-    <li data-r="H1 H3"><b>H1 H3</b>H1 去北、H3 去南，都稍微偏東，不要和 H2 的扇形重疊。</li>
-    <li data-r="H2"><b>H2</b>去西側。大地搖動一判定，立刻跑到 DPS 那邊，不然會吃到火光吐息。</li>
-    <li data-r="D1 D2 D3"><b>D1 D2 D3</b>躲完大圈到東側集合分攤。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p3-march"><figcaption><b>步驟 1、2</b>俯衝前左右散開</figcaption></figure>
+    <figure data-map="p3-shaker"><figcaption><b>步驟 4、5</b>站位，箭頭是 H2 的路線</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p3" id="p3-2">
-  <h3>黑炎的三重奏</h3>
-  <p class="rule">以奈爾出現的方向為北</p>
-  <ol class="steps">
-    <li>全員場中集合。先找奈爾：在巴哈姆特右手邊、雙塔尼亞左手邊。</li>
-    <li>紅標出現的瞬間，巴哈姆特俯衝的方向就固定了。</li>
-    <li>第一發<b>液體地獄</b>落下後，全員一起往奈爾走，途中自然分攤熱離子光束。</li>
-    <li>到底後補師走西側，坦克和 DPS 走東側。東側會經過巴哈姆特的俯衝路線，先貼到場邊再往下。</li>
-    <li>百萬火光點 1 坦 1 補 2 DPS，直接到南側分攤。沒被點的四人踩塔，等第一顆超新星落下再進塔。</li>
-    <li>分攤後躲掉超新星，回場中處理<b>十億火光</b>，之後是三次火光吐息。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p3-column"><figcaption>跟著液體地獄往奈爾走，再左右分開</figcaption></figure>
-    <figure data-map="p3-towers"><figcaption>踩塔與南側分攤</figcaption></figure>
+  <div class="say">
+    <h3>黑炎的三重奏</h3>
+    <p class="rule">以奈爾出現的方向為北</p>
+    <ol class="steps">
+      <li>全員場中集合。先找奈爾：在巴哈姆特右手邊、雙塔尼亞左手邊。</li>
+      <li>紅標出現的瞬間，巴哈姆特俯衝的方向就固定了。</li>
+      <li>第一發<b>液體地獄</b>落下後，全員一起往奈爾走，途中自然分攤熱離子光束。</li>
+      <li>到底後補師走西側，坦克和 DPS 走東側。東側會經過巴哈姆特的俯衝路線，先貼到場邊再往下。</li>
+      <li>百萬火光點 1 坦 1 補 2 DPS，直接到南側分攤。沒被點的四人踩塔，等第一顆超新星落下再進塔。</li>
+      <li>分攤後躲掉超新星，回場中處理<b>十億火光</b>，之後是三次火光吐息。</li>
+    </ol>
+    <p class="tip">十億火光建議至少準備兩個 10% 全體減傷。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>走東側。沒被點的一人踩東南塔。</li>
+      <li data-r="H1 H2 H3"><b>H1 H2 H3</b>走西側。沒被點的兩人踩西側兩塔，由北到南依 H1、H2、H3 排。</li>
+      <li data-r="D1 D2 D3"><b>D1 D2 D3</b>走東側。沒被點的一人踩東北塔。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="H1 H2 H3"><b>H1 H2 H3</b>走西側。沒被點的兩人踩西側兩塔，由北到南依 H1、H2、H3 排。</li>
-    <li data-r="D1 D2 D3"><b>D1 D2 D3</b>走東側。沒被點的一人踩東北塔。</li>
-    <li data-r="MT ST"><b>MT ST</b>走東側。沒被點的一人踩東南塔。</li>
-  </ul>
-  <p class="tip">十億火光建議至少準備兩個 10% 全體減傷。</p>
+  <div class="show">
+    <figure data-map="p3-column"><figcaption><b>步驟 3、4</b>往奈爾走，再左右分開</figcaption></figure>
+    <figure data-map="p3-towers"><figcaption><b>步驟 5</b>踩塔與南側分攤</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p3" id="p3-3">
-  <h3>災厄的三重奏</h3>
-  <p class="rule">以奈爾所在的拘束器為南</p>
-  <p>三王出現在 P1 的三個拘束器上，位置隨機。雙坦要截風暴之翼的兩條線，各帶到前方左右的拘束器。</p>
-  <ol class="steps">
-    <li>全員先到奈爾腳下聽台詞，坦克站靠北側。</li>
-    <li>台詞分兩種：
-      <ul>
-        <li><b>月環先</b>：留在奈爾腳下，之後散開。坦克這時接線去前方拘束器。凶鳥衝打完，其他人回奈爾的拘束器。</li>
-        <li><b>凶鳥衝先</b>：小幅散開，再回奈爾腳下躲月環，坦克接線去前方拘束器。</li>
-      </ul>
-    </li>
-    <li><b>乙太失控</b>：所有人都要站在拘束器上。</li>
-    <li><b>隕石流</b>：散開。</li>
-    <li>到巴哈姆特前方集合吃十億火光，再接火光吐息、夷為平地、火光吐息。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p3-close"><figcaption>凶鳥衝先：小幅散開</figcaption></figure>
-    <figure data-map="p3-wide"><figcaption>月環先，以及最後的隕石流</figcaption></figure>
+  <div class="say">
+    <h3>災厄的三重奏</h3>
+    <p class="rule">以奈爾所在的拘束器為南</p>
+    <p>三王出現在 P1 的三個拘束器上，位置隨機。雙坦要截風暴之翼的兩條線，各帶到前方左右的拘束器。</p>
+    <ol class="steps">
+      <li>全員先到奈爾腳下聽台詞，坦克站靠北側。</li>
+      <li>台詞分兩種：
+        <ul>
+          <li><b>月環先</b>：留在奈爾腳下，之後散開。坦克這時接線去前方拘束器。凶鳥衝打完，其他人回奈爾的拘束器。</li>
+          <li><b>凶鳥衝先</b>：小幅散開，再回奈爾腳下躲月環，坦克接線去前方拘束器。</li>
+        </ul>
+      </li>
+      <li><b>乙太失控</b>：所有人都要站在拘束器上。</li>
+      <li><b>隕石流</b>：散開。</li>
+      <li>到巴哈姆特前方集合吃十億火光，再接火光吐息、夷為平地、火光吐息。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>截一條線，去前方左側（西）的拘束器。</li>
+      <li data-r="ST"><b>ST</b>截另一條線，去前方右側（東）的拘束器。</li>
+      <li data-r="H1 H2 H3 D1 D2 D3"><b>補師與 DPS</b>乙太失控前回到奈爾的拘束器。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>截一條線，去前方左側（西）的拘束器。</li>
-    <li data-r="ST"><b>ST</b>截另一條線，去前方右側（東）的拘束器。</li>
-    <li data-r="H1 H2 H3 D1 D2 D3"><b>補師與 DPS</b>乙太失控前回到奈爾的拘束器。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p3-close"><figcaption><b>步驟 2</b>凶鳥衝先：小幅散開</figcaption></figure>
+    <figure data-map="p3-wide"><figcaption><b>步驟 2、4</b>月環先，以及隕石流</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p3" id="p3-4">
-  <h3>天地的三重奏</h3>
-  <p class="rule">以三王中間那隻為北</p>
-  <ol class="steps">
-    <li>全員場中集合。標記出現的瞬間，巴哈姆特和雙塔尼亞的俯衝方向就固定了，照奈爾的位置散開。</li>
-    <li>王抬起翅膀後沿場邊移動，躲旋風和百萬火光。</li>
-    <li>外圈出現八座塔。往場中靠，找到自己的塔，讓<b>天崩地裂</b>把你擊退進去。</li>
-    <li>進塔後看<b>熱離子爆發</b>的旋轉方向，開疾跑順著追，把超新星丟在外圈，一路往內繞。</li>
-    <li>場中集合分攤火球，再補滿血吃十億火光。</li>
-  </ol>
-  <div class="maps three">
-    <figure data-map="p3-nael-west"><figcaption>奈爾在西：東西各四人</figcaption></figure>
-    <figure data-map="p3-nael-mid"><figcaption>奈爾在中間</figcaption></figure>
-    <figure data-map="p3-nael-east"><figcaption>奈爾在東：東西各四人</figcaption></figure>
+  <div class="say">
+    <h3>天地的三重奏</h3>
+    <p class="rule">以三王中間那隻為北</p>
+    <ol class="steps">
+      <li>全員場中集合。標記出現的瞬間，巴哈姆特和雙塔尼亞的俯衝方向就固定了，照奈爾的位置散開。</li>
+      <li>王抬起翅膀後沿場邊移動，躲旋風和百萬火光。</li>
+      <li>外圈出現八座塔。往場中靠，找到自己的塔，讓<b>天崩地裂</b>把你擊退進去。</li>
+      <li>進塔後看<b>熱離子爆發</b>的旋轉方向，開疾跑順著追，把超新星丟在外圈，一路往內繞。</li>
+      <li>場中集合分攤火球，再補滿血吃十億火光。</li>
+    </ol>
+    <p class="tip">塔從奈爾腳下那座開始數，<b>順時針</b>依序是 H1、H3、D1、D2、D3、ST、MT、H2。塔的位置每次不同，圖是其中一例。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>不算奈爾腳下那座，逆時針第二座。</li>
+      <li data-r="ST"><b>ST</b>不算奈爾腳下那座，逆時針第三座。</li>
+      <li data-r="H1"><b>H1</b>奈爾腳下，也就是第一座塔。</li>
+      <li data-r="H2"><b>H2</b>不算奈爾腳下那座，逆時針第一座。</li>
+      <li data-r="H3"><b>H3</b>順時針第二座。</li>
+      <li data-r="D1"><b>D1</b>順時針第三座。</li>
+      <li data-r="D2"><b>D2</b>順時針第四座。</li>
+      <li data-r="D3"><b>D3</b>順時針第五座。不算奈爾腳下那座，也是逆時針第四座。</li>
+    </ul>
   </div>
-  <h4>塔怎麼分</h4>
-  <p>從奈爾腳下的塔開始數，<b>順時針</b>依序是 H1、H3、D1、D2、D3、ST、MT、H2。塔的位置每次不同，圖是其中一例。</p>
-  <div class="maps one">
-    <figure data-map="p3-ring"><figcaption>站在塔的內側，等擊退</figcaption></figure>
+  <div class="show">
+    <figure data-map="p3-nael-west"><figcaption><b>步驟 1</b>奈爾在西</figcaption></figure>
+    <figure data-map="p3-nael-east"><figcaption><b>步驟 1</b>奈爾在東</figcaption></figure>
+    <figure data-map="p3-nael-mid"><figcaption><b>步驟 1</b>奈爾在中間</figcaption></figure>
+    <figure data-map="p3-ring"><figcaption><b>步驟 3</b>站在塔的內側，等擊退</figcaption></figure>
   </div>
-  <ul class="you">
-    <li data-r="H1"><b>H1</b>奈爾腳下，也就是第一座塔。</li>
-    <li data-r="H3"><b>H3</b>順時針第二座。</li>
-    <li data-r="D1"><b>D1</b>順時針第三座。</li>
-    <li data-r="D2"><b>D2</b>順時針第四座。</li>
-    <li data-r="D3"><b>D3</b>順時針第五座，也就是逆時針第四座。</li>
-    <li data-r="ST"><b>ST</b>不算奈爾腳下那座，逆時針第三座。</li>
-    <li data-r="MT"><b>MT</b>不算奈爾腳下那座，逆時針第二座。</li>
-    <li data-r="H2"><b>H2</b>不算奈爾腳下那座，逆時針第一座。</li>
-  </ul>
 </section>
 
 <section class="mech p3" id="p3-5">
-  <h3>連擊的三重奏</h3>
-  <p class="rule">方位照地圖，拘束器在 1、2、3 號標</p>
-  <ol class="steps">
-    <li>全員排成 V 字，雙塔尼亞點三人<b>魔力煉成</b>。</li>
-    <li>看自己這一側有幾人被點：
-      <ul>
-        <li>1 人：去自己這側的北邊拘束器。</li>
-        <li>2 人：各去近的拘束器，一北一南。</li>
-        <li>3 人：中間那位去對側的北邊拘束器，另外兩人一北一南。</li>
-      </ul>
-    </li>
-    <li>沒被點的人到外側散開吃隕石流，不要站在場中與拘束器的連線上。</li>
-    <li>引爆後，沿場中到拘束器的連線直直往外跑。第二輪黑球還是追同樣三人，但要由<b>另外三人</b>進拘束器擋。</li>
-    <li>補位：人數 1 比 2 時，近的人補。0 比 3 時，三人那側剩下的一位補自己這側北邊，零人那側由頭尾兩位補北邊和 3 號標。</li>
-    <li><b>大地搖動</b>第一輪點四人，先在場中看好彼此位置再出去。其他四人在 3 號標排成方陣。</li>
-    <li>第二輪由方陣四人照相對位置出去，第一輪的四人到 A 標躲避。</li>
-    <li>回場中吃十億火光。</li>
-  </ol>
-  <div class="maps three">
-    <figure data-map="p3-v"><figcaption>V 字站位</figcaption></figure>
-    <figure data-map="p3-shake1"><figcaption>大地搖動第一輪</figcaption></figure>
-    <figure data-map="p3-shake2"><figcaption>大地搖動第二輪</figcaption></figure>
+  <div class="say">
+    <h3>連擊的三重奏</h3>
+    <p class="rule">方位照地圖，拘束器在 1、2、3 號標</p>
+    <ol class="steps">
+      <li>全員排成 V 字，雙塔尼亞點三人<b>魔力煉成</b>。</li>
+      <li>看自己這一側有幾人被點：
+        <ul>
+          <li>1 人：去自己這側的北邊拘束器。</li>
+          <li>2 人：各去近的拘束器，一北一南。</li>
+          <li>3 人：中間那位去對側的北邊拘束器，另外兩人一北一南。</li>
+        </ul>
+      </li>
+      <li>沒被點的人到外側散開吃隕石流，不要站在場中與拘束器的連線上。</li>
+      <li>引爆後，沿場中到拘束器的連線直直往外跑。第二輪黑球還是追同樣三人，但要由<b>另外三人</b>進拘束器擋。</li>
+      <li>補位：人數 1 比 2 時，近的人補。0 比 3 時，三人那側剩下的一位補自己這側北邊，零人那側由頭尾兩位補北邊和 3 號標。</li>
+      <li><b>大地搖動</b>第一輪點四人，先在場中看好彼此位置再出去。其他四人在 3 號標排成方陣。</li>
+      <li>第二輪由方陣四人照相對位置出去，第一輪的四人到 A 標躲避。</li>
+      <li>回場中吃十億火光。</li>
+    </ol>
+    <p class="tip">群龍的八重奏開始前，巴哈姆特的血量要低於 60%，否則 P5 會得到傷害提升。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="H1 MT ST H2"><b>H1 MT ST H2</b>站西側，由北到南排。</li>
+      <li data-r="D1 D2 D3 H3"><b>D1 D2 D3 H3</b>站東側，由北到南排。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="H1 MT ST H2"><b>H1 MT ST H2</b>站西側，由北到南排。</li>
-    <li data-r="D1 D2 D3 H3"><b>D1 D2 D3 H3</b>站東側，由北到南排。</li>
-  </ul>
-  <p class="tip">群龍的八重奏開始前，巴哈姆特的血量要低於 60%，否則 P5 會得到傷害提升。</p>
+  <div class="show">
+    <figure data-map="p3-v"><figcaption><b>步驟 1</b>V 字站位</figcaption></figure>
+    <figure data-map="p3-fill"><figcaption><b>步驟 5</b>例：H1、MT、ST 被點後補位</figcaption></figure>
+    <figure data-map="p3-shake1"><figcaption><b>步驟 6</b>大地搖動第一輪</figcaption></figure>
+    <figure data-map="p3-shake2"><figcaption><b>步驟 7</b>大地搖動第二輪</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p3" id="p3-6">
-  <h3>群龍的八重奏</h3>
-  <p>八隻龍依奈爾、五條小龍、巴哈姆特、雙塔尼亞的順序俯衝，每人各被點一次。最後的塔用坦克 LB3 扛過。</p>
-  <ol class="steps">
-    <li>場中集合，找到巴哈姆特，看他在正點還是斜點。
-      <ul>
-        <li><b>正點</b>（東西南北）：逆時針跑。</li>
-        <li><b>斜點</b>：順時針跑。</li>
-      </ul>
-    </li>
-    <li>第一個標記出現後，跑到巴哈姆特正對面的場邊。奈爾剛好在那裡時，沿跑動方向再多走一格（45 度）。</li>
-    <li>全員一起繞場跑，跑到巴哈姆特面前開疾跑。起點多走一格時，越過他之後才開。</li>
-    <li>紅標出現就全員回場中。這時還沒被點過的那一位，要去引導雙塔尼亞。</li>
-    <li>引導者站在雙塔尼亞的逆時針側，綠標出現後跑到另一側。</li>
-    <li>塔出現時坦克開 <b>LB3</b>。四人各踩一座塔，不用理會百萬火光的分攤圈。俯衝時往塔的中央移動，躲旋風。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p3-run-card"><figcaption>正點：從對面逆時針跑</figcaption></figure>
-    <figure data-map="p3-run-diag"><figcaption>斜點：從對面順時針跑</figcaption></figure>
-    <figure data-map="p3-run-nael"><figcaption>奈爾在對面：起點多走一格</figcaption></figure>
-    <figure data-map="p3-lb"><figcaption>引導雙塔尼亞，其他人踩塔</figcaption></figure>
+  <div class="say">
+    <h3>群龍的八重奏</h3>
+    <p>八隻龍依奈爾、五條小龍、巴哈姆特、雙塔尼亞的順序俯衝，每人各被點一次。最後的塔用坦克 LB3 扛過。</p>
+    <ol class="steps">
+      <li>場中集合，找到巴哈姆特，看他在正點還是斜點。
+        <ul>
+          <li><b>正點</b>（東西南北）：逆時針跑。</li>
+          <li><b>斜點</b>：順時針跑。</li>
+        </ul>
+      </li>
+      <li>第一個標記出現後，跑到巴哈姆特正對面的場邊。奈爾剛好在那裡時，沿跑動方向再多走一格（45 度）。</li>
+      <li>全員一起繞場跑，跑到巴哈姆特面前開疾跑。起點多走一格時，越過他之後才開。</li>
+      <li>紅標出現就全員回場中。這時還沒被點過的那一位，要去引導雙塔尼亞。</li>
+      <li>引導者站在雙塔尼亞的逆時針側，綠標出現後跑到另一側。</li>
+      <li>塔出現時坦克開 <b>LB3</b>。四人各踩一座塔，不用理會百萬火光的分攤圈。俯衝時往塔的中央移動，躲旋風。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>塔出現時一人開 LB3。引導者是坦克的話，由另一位坦克開。</li>
+      <li data-r="H1 H2 H3 D1 D2 D3"><b>補師與 DPS</b>記住自己有沒有被點過。全部標記過後還沒輪到你，你就是引導者。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT ST"><b>MT ST</b>塔出現時一人開 LB3。引導者是坦克的話，由另一位坦克開。</li>
-    <li data-r="H1 H2 H3 D1 D2 D3"><b>補師與 DPS</b>記住自己有沒有被點過。全部標記過後還沒輪到你，你就是引導者。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p3-run-card"><figcaption><b>步驟 1～3</b>正點：逆時針跑</figcaption></figure>
+    <figure data-map="p3-run-diag"><figcaption><b>步驟 1～3</b>斜點：順時針跑</figcaption></figure>
+    <figure data-map="p3-run-nael"><figcaption><b>步驟 2</b>奈爾在對面：多走一格</figcaption></figure>
+    <figure data-map="p3-lb"><figcaption><b>步驟 5、6</b>引導雙塔尼亞與踩塔</figcaption></figure>
+  </div>
 </section>
 
 <section class="phase-head p4" id="p4">
@@ -463,71 +529,89 @@
 </section>
 
 <section class="mech p4" id="p4-1">
-  <h3>開場到撞球</h3>
-  <ol class="steps">
-    <li>兩王從北側出現，拉到 A 標附近。每次都停在同樣的位置，黑球的時機才會固定。</li>
-    <li><b>垂直下落</b>和<b>巴哈姆特之爪</b>同時打坦克，順劈不要朝向隊伍。</li>
-    <li><b>液體地獄</b>：H2 沿場邊從東南引導到南。</li>
-    <li><b>魔力煉成＋旋風</b>：三名 DPS 各去一個拘束器。北側兩人先撞球再躲旋風；D3 先讓旋風落在拘束器外，再進去撞球。</li>
-    <li>坦克趁這時把兩王往北拉。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p4-start"><figcaption>開場站位</figcaption></figure>
-    <figure data-map="p4-orbs"><figcaption>液體地獄後撞球</figcaption></figure>
+  <div class="say">
+    <h3>開場到撞球</h3>
+    <ol class="steps">
+      <li>兩王從北側出現，拉到 A 標附近。每次都停在同樣的位置，黑球的時機才會固定。</li>
+      <li><b>垂直下落</b>和<b>巴哈姆特之爪</b>同時打坦克，順劈不要朝向隊伍。</li>
+      <li><b>液體地獄</b>：H2 沿場邊從東南引導到南。</li>
+      <li><b>魔力煉成＋旋風</b>：三名 DPS 各去一個拘束器。北側兩人先撞球再躲旋風；D3 先讓旋風落在拘束器外，再進去撞球。</li>
+      <li>坦克趁這時把兩王往北拉。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>挑釁奈爾，承受巴哈姆特之爪。</li>
+      <li data-r="ST"><b>ST</b>負責雙塔尼亞，承受垂直下落。</li>
+      <li data-r="H2"><b>H2</b>引導液體地獄，東南到南。</li>
+      <li data-r="H1 H3"><b>H1 H3</b>離三個拘束器遠一點，注意雙坦血量。</li>
+      <li data-r="D1"><b>D1</b>1 號標撞球，再躲旋風。</li>
+      <li data-r="D2"><b>D2</b>2 號標撞球，再躲旋風。</li>
+      <li data-r="D3"><b>D3</b>在 3 號標外等旋風，再進去撞球。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>挑釁奈爾，承受巴哈姆特之爪。</li>
-    <li data-r="ST"><b>ST</b>負責雙塔尼亞，承受垂直下落。</li>
-    <li data-r="H2"><b>H2</b>引導液體地獄，東南到南。</li>
-    <li data-r="D1"><b>D1</b>1 號標撞球，再躲旋風。</li>
-    <li data-r="D2"><b>D2</b>2 號標撞球，再躲旋風。</li>
-    <li data-r="D3"><b>D3</b>在 3 號標外等旋風，再進去撞球。</li>
-    <li data-r="H1 H3"><b>H1 H3</b>離三個拘束器遠一點，注意雙坦血量。</li>
-  </ul>
+  <div class="show">
+    <figure data-map="p4-start"><figcaption><b>步驟 1</b>開場站位</figcaption></figure>
+    <figure data-map="p4-orbs"><figcaption><b>步驟 3、4</b>H2 的路線與撞球位置</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech p4" id="p4-2">
-  <h3>奈爾三段台詞</h3>
-  <p>第一招一定是月環或鋼鐵，後面兩招照關鍵字處理。</p>
-  <table>
-    <thead><tr><th scope="col">第一招</th><th scope="col">第二招</th><th scope="col">第三招</th></tr></thead>
-    <tbody>
-      <tr><td>月環</td><td>散開</td><td>分攤</td></tr>
-      <tr><td>月環</td><td>鋼鐵</td><td>散開</td></tr>
-      <tr><td>鋼鐵</td><td>分攤</td><td>散開</td></tr>
-      <tr><td>鋼鐵</td><td>散開</td><td>分攤</td></tr>
-    </tbody>
-  </table>
-  <ol class="steps">
-    <li><b>月環</b>：MT、ST、D1、D2 靠近奈爾，其他人待在遠處不動。</li>
-    <li><b>鋼鐵</b>：MT、ST、D1、D2 離開奈爾，其他人不動。</li>
-    <li><b>凶鳥衝</b>：以 4 號標為中心散開，H1 站 4 號標。</li>
-    <li><b>熱離子光束</b>：回 4 號標分攤。</li>
-    <li>台詞結束馬上接<b>旋風</b>，各自往自己的方向散開。</li>
-    <li>回 4 號標補血、上減傷，處理<b>百萬火光</b>。</li>
-    <li><b>死刑</b>和<b>凶鳥尖喙</b>同時詠唱，雙坦互換目標，再把王拉回 A 標。</li>
-  </ol>
-  <div class="maps">
+  <div class="say">
+    <h3>奈爾三段台詞</h3>
+    <p>第一招一定是月環或鋼鐵，只有四種組合。</p>
+    <table>
+      <thead><tr><th scope="col">第一招</th><th scope="col">第二招</th><th scope="col">第三招</th></tr></thead>
+      <tbody>
+        <tr><td>月環</td><td>散開</td><td>分攤</td></tr>
+        <tr><td>月環</td><td>鋼鐵</td><td>散開</td></tr>
+        <tr><td>鋼鐵</td><td>分攤</td><td>散開</td></tr>
+        <tr><td>鋼鐵</td><td>散開</td><td>分攤</td></tr>
+      </tbody>
+    </table>
+    <p>散開以 4 號標為中心，H1 站 4 號標；分攤也在 4 號標。台詞結束後：</p>
+    <ol class="steps">
+      <li>馬上接<b>旋風</b>，各自往自己的方向散開。</li>
+      <li>回 4 號標補血、上減傷，處理<b>百萬火光</b>。</li>
+      <li><b>死刑</b>和<b>凶鳥尖喙</b>同時詠唱，雙坦互換目標，再把王拉回 A 標。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>月環靠近、鋼鐵離開。台詞期間雙塔尼亞會一直普攻。死刑時互換目標並開減傷。</li>
+      <li data-r="D1 D2"><b>D1 D2</b>月環靠近、鋼鐵離開。</li>
+      <li data-r="H1 H2 H3 D3"><b>H1 H2 H3 D3</b>月環和鋼鐵都不用動。</li>
+    </ul>
+  </div>
+  <div class="show">
     <figure data-map="p4-dynamo"><figcaption>月環</figcaption></figure>
     <figure data-map="p4-chariot"><figcaption>鋼鐵</figcaption></figure>
-    <figure data-map="p4-spread"><figcaption>凶鳥衝</figcaption></figure>
-    <figure data-map="p4-twister"><figcaption>旋風散開方向</figcaption></figure>
+    <figure data-map="p4-spread"><figcaption>散開（凶鳥衝）</figcaption></figure>
+    <figure data-map="p4-twister"><figcaption><b>步驟 1</b>旋風散開方向</figcaption></figure>
   </div>
-  <ul class="you">
-    <li data-r="MT ST"><b>MT ST</b>台詞期間雙塔尼亞會一直普攻。死刑時互換目標並開減傷。</li>
-    <li data-r="D1 D2"><b>D1 D2</b>月環靠近、鋼鐵離開。</li>
-    <li data-r="H1 H2 H3 D3"><b>H1 H2 H3 D3</b>月環和鋼鐵都不用動。</li>
-  </ul>
 </section>
 
 <section class="mech p4" id="p4-3">
-  <h3>第二輪的不同</h3>
-  <ul class="plain">
-    <li>第一輪用月環開頭，第二輪就是鋼鐵開頭，反過來也一樣。</li>
-    <li>順序對調：先死刑與換坦，再百萬火光。</li>
-    <li>收尾用遠程極限技，讓兩隻王同時倒下。</li>
-    <li>結束後全員會復活，後半的補師資源可以放心用完。</li>
-  </ul>
+  <div class="say">
+    <h3>第二輪的不同</h3>
+    <p>奈爾的第一招和第一輪相反，換坦也提前到百萬火光之前。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>先死刑換坦，再吃百萬火光。</li>
+      <li data-r="H1 H2 H3"><b>H1 H2 H3</b>結束後全員會復活，後半的補師資源可以放心用完。</li>
+      <li data-r="D1 D2"><b>D1 D2</b>控制兩隻王的血量，讓牠們同時倒下。</li>
+      <li data-r="D3"><b>D3</b>用遠程極限技收尾，同時打到兩隻王。</li>
+    </ul>
+  </div>
+  <div class="show">
+    <table class="wide">
+      <thead><tr><th scope="col">順序</th><th scope="col">第一輪</th><th scope="col">第二輪</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1</th><td>垂直下落＋巴哈姆特之爪</td><td>相同</td></tr>
+        <tr><th scope="row">2</th><td>液體地獄</td><td>相同</td></tr>
+        <tr><th scope="row">3</th><td>撞球＋旋風</td><td>相同</td></tr>
+        <tr><th scope="row">4</th><td>奈爾台詞，月環或鋼鐵開頭</td><td><b>開頭換成另一種</b></td></tr>
+        <tr><th scope="row">5</th><td>旋風</td><td>相同</td></tr>
+        <tr><th scope="row">6</th><td>百萬火光</td><td><b>死刑＋凶鳥尖喙</b></td></tr>
+        <tr><th scope="row">7</th><td>死刑＋凶鳥尖喙</td><td><b>百萬火光</b></td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <section class="phase-head p5" id="p5">
@@ -536,92 +620,100 @@
 </section>
 
 <section class="mech p5" id="p5-1">
-  <h3>分攤與死刑</h3>
-  <table>
-    <thead><tr><th scope="col">循環</th><th scope="col">順序</th><th scope="col">死亡輪迴由誰接</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">1</th><td>分攤 → 死刑 → 地火</td><td>3 連，雙坦減傷分攤</td></tr>
-      <tr><th scope="row">2</th><td><b>死刑 → 分攤</b> → 地火</td><td>4 連，ST 無敵</td></tr>
-      <tr><th scope="row">3</th><td>分攤 → 死刑 → 地火</td><td>5 連，MT 無敵</td></tr>
-      <tr><th scope="row">4</th><td>分攤 → 死刑 → 地火</td><td>6 連，雙坦減傷分攤</td></tr>
-      <tr><th scope="row">5</th><td>分攤 → 滅團</td><td>無</td></tr>
-    </tbody>
-  </table>
-  <ol class="steps">
-    <li><b>無盡頓悟</b>：全員在王腳下分攤，少一個人就可能有人倒下。需要滿血、至少三個 10% 全體減傷和護盾。</li>
-    <li>前兩次在 4 號標分攤。第三次起，躲完地火直接在原地分攤。</li>
-    <li><b>死亡輪迴</b>：坦克在北側承受，其他人離開坦克。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p5-stack"><figcaption>無盡頓悟</figcaption></figure>
-    <figure data-map="p5-akh"><figcaption>死亡輪迴</figcaption></figure>
-  </div>
-  <ul class="you">
-    <li data-r="MT"><b>MT</b>第 1、4 次和 ST 分攤，第 3 次開無敵單吃。</li>
-    <li data-r="ST"><b>ST</b>第 1、4 次和 MT 分攤，第 2 次開無敵單吃。</li>
-    <li data-r="H1 H2 H3 D3"><b>H1 H2 H3 D3</b>15 秒的全體減傷在無盡頓悟快結束時再開，可以一起蓋到第 1、4 次死亡輪迴。</li>
-    <li data-r="D1 D2"><b>D1 D2</b>減傷排在無盡頓悟，和隊友錯開。</li>
-  </ul>
-  <details>
-    <summary>無盡頓悟減傷分配範例</summary>
+  <div class="say">
+    <h3>分攤與死刑</h3>
     <table>
-      <thead><tr><th scope="col">次數</th><th scope="col">減傷</th></tr></thead>
+      <thead><tr><th scope="col">循環</th><th scope="col">順序</th><th scope="col">死亡輪迴</th></tr></thead>
       <tbody>
-        <tr><th scope="row">每次</th><td>H2 地面減傷、H3 全體減傷與群體護盾</td></tr>
-        <tr><th scope="row">1</th><td>ST 全體減傷、D2 減傷、D3 昏亂</td></tr>
-        <tr><th scope="row">2</th><td>ST 雪仇、D1 牽制</td></tr>
-        <tr><th scope="row">3</th><td>MT 雪仇、ST 全體減傷、D3 昏亂</td></tr>
-        <tr><th scope="row">4</th><td>ST 雪仇、D2 減傷</td></tr>
-        <tr><th scope="row">5</th><td>MT 雪仇、D1 牽制</td></tr>
+        <tr><th scope="row">1</th><td>分攤 → 死刑 → 地火</td><td>3 連，雙坦分攤</td></tr>
+        <tr><th scope="row">2</th><td><b>死刑 → 分攤</b> → 地火</td><td>4 連，ST 無敵</td></tr>
+        <tr><th scope="row">3</th><td>分攤 → 死刑 → 地火</td><td>5 連，MT 無敵</td></tr>
+        <tr><th scope="row">4</th><td>分攤 → 死刑 → 地火</td><td>6 連，雙坦分攤</td></tr>
+        <tr><th scope="row">5</th><td>分攤 → 滅團</td><td>無</td></tr>
       </tbody>
     </table>
-    <p>實際內容依職業調整。</p>
-  </details>
+    <ol class="steps">
+      <li><b>無盡頓悟</b>（分攤）：全員在王腳下，少一個人就可能有人倒下。需要滿血、至少三個 10% 全體減傷和護盾。</li>
+      <li>前兩次在 4 號標分攤。第三次起，躲完地火直接在原地分攤。</li>
+      <li><b>死亡輪迴</b>（死刑）：坦克在北側承受，其他人離開坦克。</li>
+    </ol>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT"><b>MT</b>第 1、4 次和 ST 分攤，第 3 次開無敵單吃。</li>
+      <li data-r="ST"><b>ST</b>第 1、4 次和 MT 分攤，第 2 次開無敵單吃。</li>
+      <li data-r="H1 H2 H3 D3"><b>H1 H2 H3 D3</b>15 秒的全體減傷在無盡頓悟快結束時再開，可以一起蓋到第 1、4 次死亡輪迴。</li>
+      <li data-r="D1 D2"><b>D1 D2</b>減傷排在無盡頓悟，和隊友錯開。</li>
+    </ul>
+  </div>
+  <div class="show">
+    <figure data-map="p5-stack"><figcaption><b>步驟 1</b>無盡頓悟</figcaption></figure>
+    <figure data-map="p5-akh"><figcaption><b>步驟 3</b>死亡輪迴</figcaption></figure>
+    <table class="wide">
+      <caption>無盡頓悟減傷範例，依職業調整</caption>
+      <tbody>
+        <tr><th scope="row">每次</th><td>H2 地面減傷、H3 全體減傷與群體護盾</td></tr>
+        <tr><th scope="row">第 1 次</th><td>ST 全體減傷、D2 減傷、D3 昏亂</td></tr>
+        <tr><th scope="row">第 2 次</th><td>ST 雪仇、D1 牽制</td></tr>
+        <tr><th scope="row">第 3 次</th><td>MT 雪仇、ST 全體減傷、D3 昏亂</td></tr>
+        <tr><th scope="row">第 4 次</th><td>ST 雪仇、D2 減傷</td></tr>
+        <tr><th scope="row">第 5 次</th><td>MT 雪仇、D1 牽制</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <section class="mech p5" id="p5-2">
-  <h3>百京火光（地火）</h3>
-  <p>六條平行路線，每次亮兩條，共三組。箭頭是爆炸前進的方向。</p>
-  <ol class="steps">
-    <li>詠唱時從場邊找出<b>最先亮的兩條</b>。</li>
-    <li>移動到其中一條的旁邊等，靠場中的那一側比較安全。</li>
-    <li>等它炸過去，切進剛燒過的路線。</li>
-    <li>留在裡面等三組都過去，再跟著王處理下一招。</li>
-  </ol>
-  <div class="maps">
-    <figure data-map="p5-exa1"><figcaption>在第一組旁邊等</figcaption></figure>
-    <figure data-map="p5-exa2"><figcaption>炸過後切進去</figcaption></figure>
+  <div class="say">
+    <h3>百京火光（地火）</h3>
+    <p>六條平行路線，每次亮兩條，共三組。箭頭是爆炸前進的方向。</p>
+    <ol class="steps">
+      <li>詠唱時從場邊找出<b>最先亮的兩條</b>。</li>
+      <li>移動到其中一條的旁邊等，靠場中的那一側比較安全。</li>
+      <li>等它炸過去，切進剛燒過的路線。</li>
+      <li>留在裡面等三組都過去，再跟著王處理下一招。</li>
+    </ol>
+    <p class="tip">由外往內躲的空間很小，容易失誤，不建議。縱向穿越要開疾跑。</p>
+    <ul class="you" aria-label="各職能分工">
+      <li data-r="MT ST"><b>MT ST</b>第一次地火後先把王拉回場中，接第二次死亡輪迴。</li>
+      <li data-r="H1 H2 H3 D1 D2 D3"><b>補師與 DPS</b>和隊伍一起切進去。第二次起，躲完就在原地等分攤。</li>
+    </ul>
   </div>
-  <ul class="you">
-    <li data-r="MT ST"><b>MT ST</b>第一次地火後先把王拉回場中，接第二次死亡輪迴。</li>
-  </ul>
-  <p class="tip">由外往內躲的空間很小，容易失誤，不建議。縱向穿越要開疾跑。</p>
+  <div class="show">
+    <figure data-map="p5-exa1"><figcaption><b>步驟 2</b>在第一組旁邊等</figcaption></figure>
+    <figure data-map="p5-exa2"><figcaption><b>步驟 3</b>炸過後切進去</figcaption></figure>
+  </div>
 </section>
 
 <section class="mech" id="source">
-  <h3>來源與影片</h3>
-  <p>打法出自 minto（みんとっと）的影片。本站是玩家自行整理的繁中圖解，與 minto 沒有關聯。文字參考中文文字攻略重新撰寫，和影片不同的地方以文字版為準。</p>
-  <ul class="videos">
-    <li><a href="https://www.youtube.com/watch?v=daHMd0LEXjM">P1 雙塔尼亞</a></li>
-    <li><a href="https://www.youtube.com/watch?v=ovihrkgwGiA">P2 奈爾</a></li>
-    <li><a href="https://www.youtube.com/watch?v=8GEvLbpiBI0">P3 前半</a>：<a href="https://www.youtube.com/watch?v=8GEvLbpiBI0&amp;t=224s">進軍 3:44</a>、<a href="https://www.youtube.com/watch?v=8GEvLbpiBI0&amp;t=406s">黑炎 6:46</a>、<a href="https://www.youtube.com/watch?v=8GEvLbpiBI0&amp;t=634s">災厄 10:34</a></li>
-    <li><a href="https://www.youtube.com/watch?v=95T0YrmHgK4">P3 後半</a>：<a href="https://www.youtube.com/watch?v=95T0YrmHgK4&amp;t=204s">天地 3:24</a>、<a href="https://www.youtube.com/watch?v=95T0YrmHgK4&amp;t=510s">連擊 8:30</a>、<a href="https://www.youtube.com/watch?v=95T0YrmHgK4&amp;t=853s">群龍 14:13</a></li>
-    <li><a href="https://www.youtube.com/watch?v=MxHgJH0PV1w">P4 雙王</a></li>
-    <li><a href="https://www.youtube.com/watch?v=c5-yo4dJMGM">P5 金巴哈</a>：<a href="https://www.youtube.com/watch?v=c5-yo4dJMGM&amp;t=487s">實際流程 8:07</a></li>
-    <li><a href="https://www.youtube.com/watch?v=Kjs1VeHqedA">後來的變更點</a></li>
-  </ul>
-  <h4>和影片不同的地方</h4>
-  <table>
-    <thead><tr><th scope="col">段落</th><th scope="col">影片</th><th scope="col">本站</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">P1 開場火球</th><td>H1 不吃</td><td>H2 不吃</td></tr>
-      <tr><th scope="row">P1 44% 後的火球</th><td>被液體地獄追的人不吃</td><td>H2 不吃，被追的人跑回來吃</td></tr>
-      <tr><th scope="row">P2 白圈</th><td>依台詞調整</td><td>第一次 3→4，之後 4→A→2 旁</td></tr>
-      <tr><th scope="row">P4 液體地獄</th><td>D3，西南到南</td><td>H2，東南到南</td></tr>
-    </tbody>
-  </table>
-  <p>站位圖的座標來自練習插件 <a href="https://github.com/Knucklesssss/AnoMech-TW">AnoMech 繁中版</a>，部分位置為了躲開判定做過微調。想實際走一遍，可以用它的 minto 打法練習。</p>
-  <p class="legal">FINAL FANTASY XIV © SQUARE ENIX。本站為非官方的玩家作品。</p>
+  <div class="say">
+    <h2>來源</h2>
+    <p>打法出自 minto（みんとっと）的影片。本站是玩家自行整理的繁中圖解，與 minto 沒有關聯。文字參考中文文字攻略重新撰寫，和影片不同的地方以文字版為準。</p>
+    <p>站位圖的座標來自練習插件 <a href="https://github.com/Knucklesssss/AnoMech-TW">AnoMech 繁中版</a>，部分位置為了看清楚或躲開判定做過微調。想實際走一遍，可以用它的 minto 打法練習。</p>
+    <p class="legal">FINAL FANTASY XIV © SQUARE ENIX。本站為非官方的玩家作品。</p>
+  </div>
+  <div class="show">
+    <table>
+      <caption>minto 的影片</caption>
+      <tbody>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=daHMd0LEXjM">P1</a></th><td>雙塔尼亞</td></tr>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=ovihrkgwGiA">P2</a></th><td>奈爾</td></tr>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=8GEvLbpiBI0">P3 前半</a></th><td><a href="https://www.youtube.com/watch?v=8GEvLbpiBI0&amp;t=224s">進軍 3:44</a>、<a href="https://www.youtube.com/watch?v=8GEvLbpiBI0&amp;t=406s">黑炎 6:46</a>、<a href="https://www.youtube.com/watch?v=8GEvLbpiBI0&amp;t=634s">災厄 10:34</a></td></tr>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=95T0YrmHgK4">P3 後半</a></th><td><a href="https://www.youtube.com/watch?v=95T0YrmHgK4&amp;t=204s">天地 3:24</a>、<a href="https://www.youtube.com/watch?v=95T0YrmHgK4&amp;t=510s">連擊 8:30</a>、<a href="https://www.youtube.com/watch?v=95T0YrmHgK4&amp;t=853s">群龍 14:13</a></td></tr>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=MxHgJH0PV1w">P4</a></th><td>雙王</td></tr>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=c5-yo4dJMGM">P5</a></th><td><a href="https://www.youtube.com/watch?v=c5-yo4dJMGM&amp;t=487s">實際流程 8:07</a></td></tr>
+        <tr><th scope="row"><a href="https://www.youtube.com/watch?v=Kjs1VeHqedA">變更點</a></th><td>後來修正的打法</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <caption>和影片不同的地方</caption>
+      <thead><tr><th scope="col">段落</th><th scope="col">影片</th><th scope="col">本站</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">P1 開場火球</th><td>H1 不吃</td><td>H2 不吃</td></tr>
+        <tr><th scope="row">P1 44% 後的火球</th><td>被液體地獄追的人不吃</td><td>H2 不吃，被追的人跑回來吃</td></tr>
+        <tr><th scope="row">P2 白圈</th><td>依台詞調整</td><td>第一次 3→4，之後 4→A→2 旁</td></tr>
+        <tr><th scope="row">P4 液體地獄</th><td>D3，西南到南</td><td>H2，東南到南</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 </main>
 <script src="maps.js"></script>
